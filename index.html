@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Interactive Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+    
+    <div class="dashboard-container">
+        <header class="dashboard-header">
+            <h1 class="header-title">My Dashboard</h1>
+            <div class="theme-switcher">
+                <span class="material-symbols-outlined icon-sun">light_mode</span>
+                <div class="theme-toggle">
+                    <div class="toggle-ball"></div>
+                </div>
+                <span class="material-symbols-outlined icon-moon">dark_mode</span>
+            </div>
+        </header>
+
+        <main class="dashboard-main">
+            <section class="widget live-info-widget">
+                <h2 id="greeting">Welcome</h2>
+                <div id="live-clock">00:00:00</div>
+                <div id="live-date">Loading date...</div>
+            </section>
+            
+            <section class="widget calendar-widget">
+                <div class="calendar-header">
+                    <p class="month-year"></p>
+                    <div class="nav-buttons">
+                        <span id="prev" class="material-symbols-outlined">chevron_left</span>
+                        <span id="next" class="material-symbols-outlined">chevron_right</span>
+                    </div>
+                </div>
+                <div class="calendar-body">
+                    <ul class="calendar-grid weekdays">
+                        <li>Tue</li><li>Wed</li><li>Thu</li><li>Fri</li><li>Sat</li><li>Sun</li><li>Mon</li>
+                    </ul>
+                    <ul class="calendar-grid days">
+                        </ul>
+                </div>
+            </section>
+
+            <section class="widget events-widget">
+                <h2 class="events-title">Events for <span id="selected-date-title">Today</span></h2>
+                <div id="event-list">
+                    <p class="no-events">No events for this day. Add one below!</p>
+                </div>
+                <form id="add-event-form">
+                    <input type="text" id="event-input" placeholder="Add a new event..." autocomplete="off" required>
+                    <button type="submit"><span class="material-symbols-outlined">add</span></button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
